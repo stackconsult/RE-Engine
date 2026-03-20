@@ -16,8 +16,8 @@
     "start": "node dist/index.js"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^0.4.0",
-    "axios": "^1.6.0",
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "axios": "^1.13.5",
     "nodemailer": "^6.9.8",
     "pino": "^9.6.0",
     "uuid": "^10.0.0",
