@@ -47,7 +47,7 @@
     "ioredis": "^5.4.1",
     "joi": "^17.13.3",
     "jsonwebtoken": "^9.0.3",
-    "mailparser": "^3.6.5",
+    "mailparser": "^3.9.6",
     "node-cron": "^3.0.3",
     "openai": "^6.18.0",
     "pg": "^8.11.3",
